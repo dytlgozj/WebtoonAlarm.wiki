@@ -22,12 +22,12 @@ personal content will be completed by each developer.
 
 Nickname : dytlgozj(LJU)  
 Link : https://dytlgozj.github.io
-Introduction : student  
+Introduction : Hanyang Univerty ERICA Campus student 1st grade  
 
 Nickname : Libria(LJG)  
 Link : https://Libria.github.io  
-Introduction : student  
+Introduction : Hanyang Univerty ERICA Campus student 1st grade    
 
 Nickname : jaehak0323(LJH)  
-Link :   
-Introduction : student.
+Link : jaehak0323.github.io  
+Introduction : Hanyang Univerty ERICA Campus student 1st grade  

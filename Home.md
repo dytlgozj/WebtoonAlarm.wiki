@@ -21,7 +21,7 @@ This text will be changed.
 personal content will be completed by each developer.
 
 Nickname : dytlgozj(LJU)  
-Link : https://dytlgozj.github.io
+Link : https://dytlgozj.github.io  
 Introduction : Hanyang Univerty ERICA Campus student 1st grade  
 
 Nickname : Libria(LJG)  

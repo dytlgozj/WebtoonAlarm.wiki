@@ -1,7 +1,7 @@
 ### Welcome to our project WAP! ###
 
 ## Project Name : WAP (Webtoon Alarm Project) ###
-WAP is , Webtoon Alarm Program,be used webtoon alram.
+WAP is , Webtoon Alarm Program,be used webtoon alram.  
 This program License will follow MIT, this can change in progressing
 
 ## Title : Webtoon alrimi ###
@@ -14,15 +14,16 @@ To notice the aimed webtoon update
 Java(Android)
 
 ## Content ##
-Purpose is content.
+Purpose is content.  
 This text will be changed.
 
 ## Project Core Developer ##
 personal content will be completed by each developer.
 
-Nickname : dytlgozj(LJU)
+Nickname : dytlgozj(LJU)  
 Link : https://dytlgozj.github.io
 
-Nickname : Libria(LJG) - Link : Libria.github.io 
+Nickname : Libria(LJG)  
+Link : Libria.github.io  
 
 Nickname : jaehak0323(LJH)

@@ -21,6 +21,8 @@ This text will be changed.
 personal content will be completed by each developer.
 
 Nickname : dytlgozj(LJU)
+Link : https://dytlgozj.github.io
 
 Nickname : Libria(LJG) - Link : Libria.github.io 
+
 Nickname : jaehak0323(LJH)

@@ -18,3 +18,8 @@ Purpose is content.
 This text will be changed.
 
 ## Project Core Developer ##
+Nickname : dytlgozj(LJU)
+
+Nickname : Libria(LJG)
+
+Nickname : 

@@ -8,3 +8,13 @@ This program License will follow MIT, this can change in progressing
 Simply, Korean name
 
 ## Purpose ##
+To notice the aimed webtoon update
+
+## Used language ##
+Java(Android)
+
+## Content ##
+Purpose is content.
+This text will be changed.
+
+## Project Core Developer ##

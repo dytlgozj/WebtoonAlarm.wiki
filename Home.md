@@ -24,6 +24,6 @@ Nickname : dytlgozj(LJU)
 Link : https://dytlgozj.github.io
 
 Nickname : Libria(LJG)  
-Link : Libria.github.io  
+Link : https://Libria.github.io  
 
 Nickname : jaehak0323(LJH)

@@ -18,6 +18,8 @@ Purpose is content.
 This text will be changed.
 
 ## Project Core Developer ##
+personal content will be completed by each developer.
+
 Nickname : dytlgozj(LJU)
 
 Nickname : Libria(LJG)

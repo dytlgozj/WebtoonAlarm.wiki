@@ -22,8 +22,12 @@ personal content will be completed by each developer.
 
 Nickname : dytlgozj(LJU)  
 Link : https://dytlgozj.github.io
+Introduction : student  
 
 Nickname : Libria(LJG)  
 Link : https://Libria.github.io  
+Introduction : student  
 
-Nickname : jaehak0323(LJH)
+Nickname : jaehak0323(LJH)  
+Link :   
+Introduction : student.

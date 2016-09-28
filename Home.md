@@ -22,4 +22,4 @@ Nickname : dytlgozj(LJU)
 
 Nickname : Libria(LJG)
 
-Nickname : 
+Nickname : jaehak0323(LJH)

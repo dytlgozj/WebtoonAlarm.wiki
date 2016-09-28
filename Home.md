@@ -29,5 +29,5 @@ Link : https://Libria.github.io
 Introduction : Hanyang Univerty ERICA Campus student 1st grade    
 
 Nickname : jaehak0323(LJH)  
-Link : jaehak0323.github.io  
+Link : https://jaehak0323.github.io  
 Introduction : Hanyang Univerty ERICA Campus student 1st grade  

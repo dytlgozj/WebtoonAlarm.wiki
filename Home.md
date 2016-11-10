@@ -1,8 +1,8 @@
 ### Welcome to our project WAP! ###
 
 ## Project Name : WAP (Webtoon Alarm Project) ###
-WAP is , Webtoon Alarm Program,be used webtoon alram.  
-This program License will follow MIT, this can change in progressing
+WAP is Webtoon Alarm Program to be used for webtoon alram.  
+This program License will follow MIT. but, this can change in progressing. 
 
 ## Title : Webtoon alrimi ###
 Simply, Korean name
@@ -11,7 +11,7 @@ Simply, Korean name
 To notice the aimed webtoon update
 
 ## Used language ##
-Java(Android)
+Java(Android) and XML 
 
 ## Content ##
 Purpose is content.  

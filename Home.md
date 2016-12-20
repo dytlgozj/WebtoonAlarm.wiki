@@ -1,42 +1,87 @@
-### Welcome to our project WAP! ###
+# WAP
+<img src="http://i67.tinypic.com/20sbz15.jpg" height = "400" width = "600">
+>[link to image](http://www.pixiv.net/whitecube/user/3219949/illust/56260187)
 
-## Project Name : WAP (Webtoon Alarm Project) ###
-WAP is Webtoon Alarm Program to be used for webtoon alram.  
-This program License will follow MIT. but, this can change in progressing. 
+## Webtoon Alarm Project
 
-## Title : Webtoon alrimi ###
-Simply, Korean name
+* WAP is Webtoon Alarm Program for used webtoon alarm.
+* It is Android Application.
+* This app contains notification function.
+* This app will be worked in Naver Webtoon at first trial test.
 
-## Purpose ##
-To notice the aimed webtoon update
+## Introduction of team developer member
 
-## Used language ##
-Java(Android) and XML 
+* Nickname : dytlgozj(JoengUm Lee)
+* Wiki page link : https://dytlgozj.github.io
+* Introduction : Hanyang University ERICA Campus student 1st grade
 
-## Content ##
-Purpose is content.  
-This text will be changed.
+* Nickname : Libria(JunGi Lee)
+* wiki page link : https://Libria.github.io
+* Introduction : Hanyang University ERICA Campus student 1st grade
 
-## Project Core Developer ##
-personal content will be completed by each developer.
+* Nickname : jaehak0323(Jahak Lee)
+* wiki page link : https://jaehak0323.github.io
+* Introduction : Hanyang University ERICA Campus student 1st grade
 
-Nickname : dytlgozj(LJU)  
-Link : https://dytlgozj.github.io  
-Introduction : Hanyang University ERICA Campus student 1st grade  
+## License
 
-Nickname : Libria(LJG)  
-Link : https://Libria.github.io  
-Introduction : Hanyang University ERICA Campus student 1st grade    
+* Open Source MIT License
+* MIT License site : https://opensource.org/licenses/MIT
 
-Nickname : jaehak0323(LJH)  
-Link : https://jaehak0323.github.io  
-Introduction : Hanyang University ERICA Campus student 1st grade  
+### Approximate license content
 
-# Concrete Requirement
-*Save Information From Setting and get Webtoon URL.*  
-*Get The last webtoon and save date.*  
+* Use free, but mark this license when you copy this in important part. and writer doesn't have any responsibility.
 
-## UI Layout
-*White Letter, White BorderLine, Black Button.*  
-*If touched button, it will connect to webtoon site.*  
-*On Setting Layout, it will have GetURLWindow, DeleteURLWindow, SetEnableNotification Button.*  
+## Purpose
+
+* We want to notice the aimed webtoon update in Naver.
+
+### Directing point
+
+* We want to notice the aimed webtoon update in all platform webtoon.
+
+## Used Language
+
+* Java
+* XML
+
+## Development environment
+
+* Windows 10 & Mac OS 10.12.2
+* Android Studio version 2.2.2
+* Android SDK 25
+* Java version 1.8.0_111
+* Jsoup version 1.10.1
+
+## Used Open Source
+
+* jsoup (Java HTML Parser, Used license : liberal MIT License)
+
+## Project development tool
+
+* Android Studio (Development)
+* Github (VCS)
+
+## Expected Function
+
+* Save Webtoon Information that what you want to be noticed.
+* In main app, webtoon page link on button what you saved
+*  - The button has lasted date and webtoon name. (webtoon information)
+* When webtoon release new cartoon, notice.
+* Notification can be set : vibration, bell, and just notification.
+*  - If notification is clicked, move to webtoon page.    
+
+## UI Design target
+
+* Simple, and clear UI.
+* The eidtic flow of function.
+
+## Future plans
+
+* Add more supporter
+* Add mainline webtoon platform.
+* ex) Daum, kToon, Nate.. etc.
+
+## What we want to tester
+
+* It may not be completed within the deadline. If there is anyone who can help us, please help us because we are stuck.
